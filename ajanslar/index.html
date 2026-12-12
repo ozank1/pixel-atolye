@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Atölye ajans ortaklığı</title>
+<meta name="claude:search" content="Ajanslara yönelik beyaz etiket hizmet tanıtım sayfası. Ajans müşterisi için web sitesi, karekodlu menü, yapay zeka sohbet asistanı ve kısa video işlerinin arkada, ajansın adıyla yapıldığını anlatır. Beyaz zemin, siyah yazı, sarı vurgulu sade bir hizmet broşürü gibi görünür; çalışma adımları, ajans fiyatları ve örnek işler içerir.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Pixel Atölye: ajanslar için arkada çalışan üretim ortağı. Web sitesi, karekodlu menü, yapay zeka asistanı ve kısa video, sizin markanızla teslim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#ecece8);--mute:light-dark(#5b5b57,#a6a6a0);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#111,#ecece8);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:600;text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--y);color:#111;font-weight:600;text-decoration:none;border:2px solid #111}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);max-width:14ch}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:28px;max-width:22ch}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(40px,7vw,96px) 0}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:46ch;margin:22px 0 30px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.fig{background:#d8d8d4;color:#111;padding:clamp(16px,3vw,32px)}
+.fig svg{width:100%;height:auto;display:block}
+.fig small{display:block;margin-top:12px;font-size:14px;color:#3a3a37}
+section{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.card{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.card p{color:var(--mute);font-size:16px}
+.price{margin-top:auto;padding-top:12px;font-size:28px;font-weight:500}
+.price span{display:block;font-size:14px;color:var(--mute);font-weight:400}
+.note{margin-top:16px;font-size:14px;color:var(--mute)}
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step b{font-size:28px;font-weight:500}
+.step h3{margin-bottom:6px}
+.step p{color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+ul.rules{list-style:none;padding:0;margin:0}
+ul.rules li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px}
+ul.rules li::before{content:"";width:14px;height:14px;background:var(--y);border:2px solid #111;margin-top:5px}
+.ex a{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ex a:hover h3{text-decoration:underline}
+.ex p{color:var(--mute);font-size:15px}
+.ex span{flex:none;font-size:22px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:500;font-size:18px;min-height:32px}
+details p{color:var(--mute);margin-top:10px;max-width:70ch}
+.cta{background:var(--y);color:#111;border-top:2px solid #111}
+.cta .w{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cta .btn{background:#111;color:#fff}
+.cta h2{margin:0}
+footer{padding:28px 0;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}nav{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#">Pixel Atölye · ajanslar için</a>
+  <nav><a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl çalışır</a><a href="#ornekler">Örnek işler</a><a href="#sss">Sorular</a></nav>
+</div></header>
+
+<main>
+<div class="w hero">
+  <div>
+    <h1>Müşteri sizin. İşi biz arkada yaparız.</h1>
+    <p class="lead">Ajansınızın müşterilerine web sitesi, karekodlu menü, yapay zeka asistanı ve kısa video üretiyoruz. İş sizin markanızla teslim edilir, müşterinizle hiç konuşmayız.</p>
+    <div class="row">
+      <a class="btn wa" href="https://wa.me/905375663551?text=Merhaba%2C%20ajans%20ortakl%C4%B1%C4%9F%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
+      <a class="btn ghost" href="#hizmetler">Fiyatları görün</a>
+    </div>
+  </div>
+  <div class="fig" aria-label="Çalışma şeması: müşteri yalnız ajansı görür, Pixel Atölye arkada üretir">
+    <svg viewBox="0 0 520 330" role="img" font-family="Hanken Grotesk, sans-serif">
+      <rect x="10" y="20" width="150" height="110" fill="#fff" stroke="#111" stroke-width="2"/>
+      <text x="85" y="66" text-anchor="middle" font-size="19" font-weight="600" fill="#111">Müşteri</text>
+      <text x="85" y="92" text-anchor="middle" font-size="14" fill="#444">kafe, otel, klinik</text>
+      <rect x="185" y="20" width="150" height="110" fill="#111"/>
+      <text x="260" y="66" text-anchor="middle" font-size="19" font-weight="600" fill="#fff">Ajansınız</text>
+      <text x="260" y="92" text-anchor="middle" font-size="14" fill="#ccc">sizin markanız</text>
+      <rect x="360" y="20" width="150" height="110" fill="#ffe600" stroke="#111" stroke-width="2"/>
+      <text x="435" y="66" text-anchor="middle" font-size="19" font-weight="600" fill="#111">Pixel Atölye</text>
+      <text x="435" y="92" text-anchor="middle" font-size="14" fill="#111">arkada üretir</text>
+      <line x1="160" y1="75" x2="185" y2="75" stroke="#111" stroke-width="2"/>
+      <line x1="335" y1="75" x2="360" y2="75" stroke="#111" stroke-width="2"/>
+      <line x1="10" y1="170" x2="335" y2="170" stroke="#111" stroke-width="1" stroke-dasharray="5 5"/>
+      <text x="10" y="196" font-size="14" fill="#111">Müşterinin gördüğü taraf</text>
+      <line x1="360" y1="170" x2="510" y2="170" stroke="#111" stroke-width="1" stroke-dasharray="5 5"/>
+      <text x="360" y="196" font-size="14" fill="#111">Görünmeyen taraf</text>
+      <g font-size="15" fill="#111">
+        <rect x="360" y="215" width="150" height="24" fill="#fff" stroke="#111"/><text x="370" y="232">Web sitesi</text>
+        <rect x="360" y="245" width="150" height="24" fill="#fff" stroke="#111"/><text x="370" y="262">Karekodlu menü</text>
+        <rect x="360" y="275" width="150" height="24" fill="#fff" stroke="#111"/><text x="370" y="292">Yapay zeka asistanı</text>
+        <rect x="360" y="305" width="150" height="24" fill="#fff" stroke="#111"/><text x="370" y="322">Kısa video</text>
+      </g>
+      <path d="M260 130 V250 H350" fill="none" stroke="#111" stroke-width="2"/>
+      <path d="M342 244 L352 250 L342 256" fill="none" stroke="#111" stroke-width="2"/>
+      <text x="270" y="240" font-size="14" fill="#111">istek</text>
+      <path d="M355 300 H210 V130" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="2 4"/>
+      <text x="218" y="292" font-size="14" fill="#111">teslim</text>
+    </svg>
+    <small>Müşteriniz yalnız sizi görür. Biz görünmeyen taraftayız.</small>
+  </div>
+</div>
+
+<section id="hizmetler"><div class="w">
+  <h2>Ne üretiyoruz, ajansa fiyatı ne</h2>
+  <div class="grid" id="hz"></div>
+  <p class="note">Fiyatlar ajansa özeldir. Müşterinize satış fiyatını siz belirlersiniz. Tüm fiyatlar KDV hariçtir.</p>
+</div></section>
+
+<section id="nasil"><div class="w two">
+  <div>
+    <h2>Bir iş nasıl yürür</h2>
+    <div class="steps" id="st"></div>
+  </div>
+  <div>
+    <h2>Size verdiğimiz sözler</h2>
+    <ul class="rules" id="rl"></ul>
+  </div>
+</div></section>
+
+<section id="ornekler"><div class="w">
+  <h2>Örnek işler</h2>
+  <div class="ex" id="ex"></div>
+  <p class="note">Bu örnekler tanıtım için hazırlanmış hayali işletmelerdir.</p>
+</div></section>
+
+<section id="sss"><div class="w">
+  <h2>Sık sorulanlar</h2>
+  <div id="faq"></div>
+</div></section>
+
+<div class="cta"><section style="border:0"><div class="w">
+  <h2>Yoğun döneminizde yedek eliniz olalım.</h2>
+  <a class="btn wa" href="https://wa.me/905375663551?text=Merhaba%2C%20ajans%20ortakl%C4%B1%C4%9F%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp'tan yazın</a>
+</div></section></div>
+</main>
+
+<footer><div class="w">Pixel Atölye · Söke, Aydın · WhatsApp: +90 537 566 35 51</div></footer>
+
+<script>
+{
+const hz=[
+ ["Web sitesi","Esnaf ve küçük işletmeye tek sayfa ya da birkaç sayfalık, telefona uygun site. Harita, WhatsApp düğmesi, temel Google ayarları dahil.","3 iş günü","4.900 TL"],
+ ["Karekodlu menü","Kafe ve restorana telefondan açılan menü ve masaya konacak karekod kartları. Fiyat değişikliğini biz işleriz.","1 iş günü","1.900 TL + yıllık 750 TL"],
+ ["Yapay zeka asistanı","Sitede müşterinin sorularını 7/24 cevaplayan, rezervasyon ve fiyat soran asistan. Türkçe ve yabancı dilde konuşur.","5 iş günü","Kurulum 3.500 TL + aylık 650 TL"],
+ ["Kısa video","Instagram ve TikTok için yapay zeka ile hazırlanan tanıtım videoları. Ürün, mekan ya da kampanya anlatımı.","2 iş günü","Tanesi 750 TL · ayda 4 video 3.000 TL"]
+];
+document.getElementById('hz').innerHTML=hz.map(h=>`<div class="card"><h3>${h[0]}</h3><p>${h[1]}</p><p>Teslim: ${h[2]}</p><div class="price">${h[3]}<span>ajans fiyatı</span></div></div>`).join('');
+
+const st=[
+ ["İsteği gönderin","Müşterinin adı, işi, logosu, fotoğrafları ve ne istediği. WhatsApp ya da e-posta yeterli."],
+ ["Fiyat ve teslim tarihi","Aynı gün yazılı olarak ne yapacağımızı, fiyatı ve tarihi göndeririz."],
+ ["Üretim","İş başlar. İsterseniz ara aşamada bir önizleme görürsünüz."],
+ ["Teslim","İş sizin markanızla, sizin adınıza hazır gelir. Müşterinize siz sunarsınız."],
+ ["Düzeltme","Müşterinizin istediği düzeltmeleri siz iletirsiniz, biz yaparız."]
+];
+document.getElementById('st').innerHTML=st.map((s,i)=>`<div class="step"><b>${i+1}</b><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('');
+
+const rl=[
+ "Müşterinizle hiçbir zaman doğrudan iletişime geçmeyiz.",
+ "Yaptığımız işin hiçbir yerinde adımız geçmez.",
+ "İstediğiniz takdirde gizlilik sözleşmesi imzalarız.",
+ "Her işe 2 tur düzeltme dahildir.",
+ "Ödeme: yarısı başta, yarısı teslimde.",
+ "Söz verdiğimiz tarihte teslim ederiz."
+];
+document.getElementById('rl').innerHTML=rl.map(r=>`<li><span>${r}</span></li>`).join('');
+
+const ex=[
+ ["Tasarım vitrini","12 hazır site tasarımı: kafe, otel, restoran, klinik, kuaför.","https://ozank1.github.io/pixel-atolye/"],
+ ["Karekodlu menü örneği","Limon Ağacı Kafe için telefondan açılan 44 ürünlü menü.","https://ozank1.github.io/ornek/limon-agaci-kafe-soke/menu/"],
+ ["Otel asistanı","Mavi Koy Butik Otel için fiyat hesaplayan, birden çok dilde cevap veren asistan. Siz de deneyebilirsiniz.","https://asistan-production-4d8e.up.railway.app/otel/"]
+];
+document.getElementById('ex').innerHTML=ex.map(e=>`<a href="${e[2]}" target="_blank" rel="noopener"><div><h3>${e[0]}</h3><p>${e[1]}</p></div><span aria-hidden="true">↗</span></a>`).join('');
+
+const faq=[
+ ["Müşterim sizi fark eder mi?","Hayır. Teslim ettiğimiz işte adımız, linkimiz ya da imzamız olmaz. Müşteriniz yalnız sizi tanır."],
+ ["Alan adı ve barındırma kimde olur?","Size ya da müşterinize ait olur. İsterseniz kurulumunu biz yaparız, hesap sizde kalır."],
+ ["Acil iş alıyor musunuz?","Takvim uygunsa evet. Acil teslim için önce yazın, durumu aynı gün söyleriz."],
+ ["Sürekli çalışmak zorunda mıyız?","Hayır. Tek bir işle başlayabilirsiniz. Memnun kalırsanız aylık düzenli anlaşma yaparız."],
+ ["Yurt dışındaki ajanslarla çalışıyor musunuz?","Evet, yazılı iletişimle çalışırız."]
+];
+document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
